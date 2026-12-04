@@ -1,10 +1,9 @@
 # Hey there! 👋 I'm Mark
 
-### Electronics & Communication Engineering Student | Embedded Systems | VLSI | Cloud Computing | Networking 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=markoyster23&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212738685%3Fu%3D529d34c584b66f8fb9cf62dc2b1fcd1c42157e9b%26v%3D4" alt="markoyster23 hero visual" />
+</p>
 
-🎓 B.E. Electronics and Communication Engineering — Saveetha Engineering College, Chennai, India.
-
-I'm passionate about building practical engineering solutions at the intersection of electronics, embedded systems, hardware design, and software. I enjoy exploring emerging technologies, developing projects, and continuously expanding my technical skills.
 
 ---
 
