@@ -1,63 +1,115 @@
-# Hey there! 👋 I'm Mark
+<div align="center">
 
-### Electronics & Communication Engineering Student | Embedded Systems | VLSI | Cloud Computing | Networking 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · markoyster23</sub></p>
+<h1>Mark Oyster</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-🎓 B.E. Electronics and Communication Engineering — Saveetha Engineering College, Chennai, India.
+<p><a href="https://github.com/markoyster23">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/212738685?u=529d34c584b66f8fb9cf62dc2b1fcd1c42157e9b&amp;v=4" width="180" alt="Mark Oyster GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-I'm passionate about building practical engineering solutions at the intersection of electronics, embedded systems, hardware design, and software. I enjoy exploring emerging technologies, developing projects, and continuously expanding my technical skills.
+<h2>What teams can evaluate quickly</h2>
 
----
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · JavaScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 2 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>78 contributions · 23 active days</p></td>
+</tr>
+</table>
 
-## 🚀 About Me
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-- 🔌 Interested in **Embedded Systems, VLSI Design, RF Engineering, and Industrial Automation**.
-- 💻 Programming with Python, C, and C++.
-- ⚙️ Exploring PLCs, industrial drives, IIoT, and automation technologies.
-- ☁️ Interested in Cloud Computing, AWS, and Google Cloud.
-- 🔬 Working on hardware-oriented projects and low-power VLSI research.
-- 📚 Always learning, experimenting, and building something new.
+<h2>Proof at a glance</h2>
 
----
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=markoyster23&theme=shadow_blue&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=markoyster23&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
----
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![SolidJS](https://img.shields.io/badge/SolidJS-2c4f7c?style=for-the-badge&logo=solid&logoColor=c8c9cb) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>78</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
----
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=markoyster23"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=markoyster23&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212738685%3Fu%3D529d34c584b66f8fb9cf62dc2b1fcd1c42157e9b%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=markoyster23&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212738685%3Fu%3D529d34c584b66f8fb9cf62dc2b1fcd1c42157e9b%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Mark Oyster GitHub proof metrics" />
+</picture></a>
+</p>
 
-## 💡 Featured Projects
+<h2>Selected work</h2>
 
-### 🔹 FPGA-Based Real-Time Collision Control System Using Machine Learning
-Developing a hardware-oriented collision detection and control solution integrating FPGA technology and machine learning.
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=markoyster23&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212738685%3Fu%3D529d34c584b66f8fb9cf62dc2b1fcd1c42157e9b%26v%3D4&repos=markoyster23%2F-Python-TCP-Client-Server-GUI-application-with-multithreading-and-simulation%2Cmarkoyster23%2FPaperOrchestra%2Cmarkoyster23%2FTest-ECG-Analysis-Using-CNN-Accelerator%2Cmarkoyster23%2FPORTFOLIO&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=markoyster23&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212738685%3Fu%3D529d34c584b66f8fb9cf62dc2b1fcd1c42157e9b%26v%3D4&repos=markoyster23%2F-Python-TCP-Client-Server-GUI-application-with-multithreading-and-simulation%2Cmarkoyster23%2FPaperOrchestra%2Cmarkoyster23%2FTest-ECG-Analysis-Using-CNN-Accelerator%2Cmarkoyster23%2FPORTFOLIO&v=recruiter-projects-1&mode=dark" width="100%" alt="Mark Oyster selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/markoyster23/-Python-TCP-Client-Server-GUI-application-with-multithreading-and-simulation">-Python-TCP-Client-Server-GUI-application-with-multithreading-and-simulation</a></h3>
+<p>A selected public project.</p>
+<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/markoyster23/-Python-TCP-Client-Server-GUI-application-with-multithreading-and-simulation">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-### 🔹 Ultra-Low-Power VLSI Architecture for ECG-Based Arrhythmia Detection
-Research focused on efficient VLSI architecture and CNN accelerators for ECG-based arrhythmia detection.
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/markoyster23/PaperOrchestra">PaperOrchestra</a></h3><p>An automated AI research-paper writer based off Google's PaperOrchestra paper's implementation through a skills - benchmark + autoraters using any co</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/markoyster23/Test-ECG-Analysis-Using-CNN-Accelerator">Test-ECG-Analysis-Using-CNN-Accelerator</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/markoyster23/PORTFOLIO">PORTFOLIO</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-### 🔹 RF Detection System
-An electronics project focused on detecting radio-frequency signals.
+<h2>Technical toolkit</h2>
 
-### 🔹 Three-Stage FM Transmitter
-Designed and explored a multi-stage FM transmission circuit.
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=markoyster23&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212738685%3Fu%3D529d34c584b66f8fb9cf62dc2b1fcd1c42157e9b%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=markoyster23&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212738685%3Fu%3D529d34c584b66f8fb9cf62dc2b1fcd1c42157e9b%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Mark Oyster technology stack" />
+</picture>
+</p>
 
-### 🔹 PaperOrchestra 
-AI model to generate research paper with an ease.
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>32% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>27% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>19% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>17% of public code</sub></td>
+<td width="20%" align="center"><strong>Shell</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
 
-### 🔹Python TCP Client-Server GUI Application
-A modern, robust, and multithreaded desktop application demonstrating TCP/IP socket communication built using Python 3.
+<h2>Consistency signal</h2>
 
-## 🤝 Let's Connect
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=markoyster23&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212738685%3Fu%3D529d34c584b66f8fb9cf62dc2b1fcd1c42157e9b%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=markoyster23&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212738685%3Fu%3D529d34c584b66f8fb9cf62dc2b1fcd1c42157e9b%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Mark Oyster contribution activity" />
+</picture>
+</p>
 
-- 💼 LinkedIn: [MARK OYSTER J](https://www.linkedin.com/in/mark-oyster-j-5266622b6/)
-- 📧 Email: 10328.markoyster@gmail.com
-- 🌐 Portfolio: [markoyster23.com](https://portfolio-gilt-two-fb19wiwef7.vercel.app/)
-- 🐙 GitHub: [@markoyster23](https://github.com/markoyster23)
+<hr />
 
----
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/markoyster23">GitHub</a></td>
+</tr>
+</table>
 
-### ⚡ Engineering Mindset
-
-*"Turning ideas into circuits, circuits into systems, and systems into intelligent solutions."*
-
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+<p align="center"><sub>Mark Oyster · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=markoyster23">GitSkins</a></sub></p>
