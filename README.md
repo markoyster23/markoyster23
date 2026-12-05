@@ -18,9 +18,7 @@
 
 ---
 # 📊 GitHub Stats:
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=markoyster23&theme=github-dark&mode=dark" alt="markoyster23's GitHub Stats" width="49%" />
-</p>
+
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=markoyster23&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
